@@ -1,4 +1,4 @@
-<title>The 16:30</title>
+<title>The 16:30 — Month in Review</title>
 <style>
   :root {
     --paper: #F6F5F1;
@@ -46,6 +46,13 @@
     letter-spacing: 0.01em;
     margin: 0 0 0.35rem;
   }
+  .masthead .kicker {
+    font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    color: var(--accent);
+    margin: 0 0 0.3rem;
+  }
   .masthead .dateline {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     font-size: 0.72rem;
@@ -90,6 +97,18 @@
     text-align: center;
     margin: 0 0 0.5rem;
   }
+  .part-label {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+    font-weight: 600;
+    text-align: center;
+    margin: 2.6rem 0 0;
+    padding-top: 1.1rem;
+    border-top: 2px solid var(--ink);
+  }
   section { margin-top: 2.3rem; }
   .section-label { text-align: left; border-bottom: 1px solid var(--rule); padding-bottom: 0.4rem; }
   .item { margin-top: 1.15rem; }
@@ -107,27 +126,19 @@
     font-size: 0.74rem;
     color: var(--muted);
   }
-  .vlabel { color: var(--accent); }
-  .item.desknote { border-left: 2px solid var(--rule); padding-left: 0.8rem; }
-  .item.desknote h3 { font-size: 0.95rem; font-weight: 600; color: var(--muted); }
-  .item.desknote p { font-size: 0.86rem; color: var(--muted); }
-  .tag-single { color: var(--amber); font-weight: 600; }
-  .longview-intro {
-    font-size: 0.88rem;
-    color: var(--muted);
-    margin: 0 0 0.8rem;
-  }
+  .status-open { color: var(--amber); font-weight: 600; }
+  .status-resolved { color: var(--accent); font-weight: 600; }
+  .moved-intro { font-size: 0.96rem; margin: 1.1rem 0 0.9rem; }
   .table-wrap { overflow-x: auto; }
-  .longview table {
+  .movers table {
     border-collapse: collapse;
     width: 100%;
-    min-width: 46rem;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     font-variant-numeric: tabular-nums;
   }
-  .longview th {
-    text-align: right;
+  .movers th {
+    text-align: left;
     font-weight: 600;
     color: var(--muted);
     text-transform: uppercase;
@@ -135,24 +146,14 @@
     font-size: 0.66rem;
     padding: 0.4rem 0.55rem;
     border-bottom: 1px solid var(--ink);
-    cursor: pointer;
-    user-select: none;
-    white-space: nowrap;
   }
-  .longview th:hover { color: var(--accent); }
-  .longview th:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .longview th .sort-ind { display: inline-block; width: 0.8em; color: var(--accent); }
-  .longview th:first-child, .longview td:first-child { text-align: right; padding-left: 0; color: var(--muted); }
-  .longview th:nth-child(2), .longview td:nth-child(2) { text-align: left; }
-  .longview td {
-    text-align: right;
+  .movers td {
     padding: 0.45rem 0.55rem;
     border-bottom: 1px solid var(--rule);
-    white-space: nowrap;
   }
-  .longview td:nth-child(2) { font-weight: 600; }
-  .longview tr.sweden td { background: var(--amber-bg); }
-  .longview .per { color: var(--muted); font-size: 0.66rem; }
+  .movers td:first-child { font-weight: 600; }
+  .movers td:last-child { text-align: right; white-space: nowrap; }
+  .movers tr.sweden td { background: var(--amber-bg); }
   .footer {
     margin-top: 2.8rem;
     padding-top: 0.9rem;
@@ -163,554 +164,113 @@
   }
   .footer p { margin: 0 0 0.5rem; }
 </style>
-<div class="sheet">  <header class="masthead">
+
+
+<div class="sheet">
+  <header class="masthead">
     <h1>The 16:30</h1>
-    <div class="dateline">Friday 27 November 2026 &middot; Issue No. 32</div>
+    <p class="kicker">Month in Review</p>
+    <div class="dateline">November 2026 · Monday 30 November · Synthesized from the month's archive · One reader</div>
     <hr class="masthead-rule">
   </header>
-
-  <div class="notice">Coverage window: Thursday 26 November 16:30 to Friday 27 November 16:30 CET. This issue passed the Fact-checker desk. Labels show the verification level: <em>verified, primary source</em> / <em>verified, reliable secondary</em> / <em>single source, unconfirmed</em> / <em>could not verify</em>.</div>
-
-  <div class="topline-label">Top line</div>
-  <p class="topline">A strike killed a worker and briefly halted some operations at Saudi Arabia's Jazan refinery; EU leaders left without a budget, and Centre Party leaders back Kristersson before Sunday's party council.</p>
-
+  <div class="notice">Special edition, Monday 30 November 2026, replacing today&#x27;s daily. Coverage begins 12 November, when the archive restarted after a seven week gap, so this is a partial month review. Movement figures span 16 to 27 November, the first and last issues carrying the long view table. The weekend and today&#x27;s news, including today&#x27;s Riksdag vote on Kristersson, fall to Tuesday&#x27;s daily. This edition passed the Fact-checker desk's integrity pass against the archive before publishing.</div>
+  <div class="topline-label">The top line</div>
+  <p class="topline">November: the Gulf war reached Saudi Arabia&#x27;s Red Sea bypass, the AI sell-off all but erased Wall Street&#x27;s year, and SE3 power hit its 2026 high despite returning reactors.</p>
+  <div class="part-label">Part one · The month in five sections</div>
   <section>
-    <div class="section-label">1 &middot; The World</div>
+    <div class="section-label">The World</div>
     <div class="item">
-      <h3>1 &middot; Strike partly halts Saudi Arabia's Jazan refinery</h3>
-      <p>A projectile hit Aramco's 400,000 barrel a day Jazan refinery on Thursday, killing a Nepali worker, injuring several and temporarily halting some operations, Saudi Arabia's energy ministry said. The coalition blamed the Houthis. No restart date or output loss was given.</p>
-      <p class="src">Reuters via NBC News (center wire, T2); Al Jazeera (center, T2); Bloomberg via Rigzone (center, T2); Khaleej Times (center, T2). All trace to the ministry statement. The Houthis claimed attacks on Ras Tanura and the Jeddah and Jazan ports a day earlier; unverified. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3>The Gulf war reaches Saudi Arabia&#x27;s Red Sea bypass</h3>
+      <p>The Houthis took the Bab el-Mandeb coast on 15 November, named Jeddah and every Saudi Red Sea port as targets on 20 November, hit Riyadh&#x27;s financial district on 24 November and partly halted the 400,000 barrel a day Jazan refinery on 26 November. Hormuz carried 54 percent of pre-war flows in the week to 24 November.</p>
+      <div class="src"><span class="status-open">Still open</span> · no restart date for Jazan; Iran&#x27;s tanker mine claims unconfirmed.</div>
     </div>
     <div class="item">
-      <h3>2 &middot; Hormuz traffic at 54 percent of pre-war</h3>
-      <p>Kpler says total Hormuz clearances averaged 9.25 million barrels a day in the seven days to 24 November, about 54 percent of the pre-war 17.14 million. Iran's Revolutionary Guards claimed late Thursday that a tanker on an "unauthorized" route hit mines; nobody has confirmed it.</p>
-      <p class="src">The National citing Kpler (center, T2); CBS News citing IRIB (center, T2); Xinhua (center, T2); Jerusalem Post (right, T2); Iran International (right, T3, no UKMTO confirmation). No vessel, flag or casualties named. The figure is Hormuz only; Gulf exports via bypass routes are not counted. Verification: <span class="vlabel">verified, reliable secondary (flows); single source, unconfirmed (the mine claim)</span>.</p>
-    </div>
-    <div class="item">
-      <h3>3 &middot; Beijing calls in state funds; Chinese stocks jump</h3>
-      <p>The State Council called for a bigger role for the state-backed "national team" funds, led by Central Huijin, to steady markets. The CSI 300 rose about 4 percent, its biggest gain since October 2024, and the chip index a record 17.6 percent.</p>
-      <p class="src">CNBC (center, T2); Reuters via Yahoo Finance (center, T2); Finimize (T3). Outlets differ on which mainland index rose 4.2 and which 3.7. Beijing is now pledging state money to stop the AI and chip sell-off. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3>Ukraine&#x27;s war widens to Crimea and the Baltic</h3>
+      <p>Ukraine dropped a Kerch Bridge span on 17 November; Putin ruled out an energy ceasefire and Russia fired 84 cruise missiles, 27 ballistic missiles and 404 drones on 20 November. Estonia approved closing all five road crossings with Russia from 1 December, three Russian Kh-101 missiles were found crashed in Poland, and on 23 November Moscow warned Estonia of &quot;open war&quot;.</p>
+      <div class="src"><span class="status-open">Still open</span> · Estonia&#x27;s border closes tomorrow, 1 December.</div>
     </div>
   </section>
   <section>
-    <div class="section-label">2 &middot; By region</div>
+    <div class="section-label">By region</div>
     <div class="item">
-      <h3><span class="region">Europe</span> EU budget summit collapses; talks resume 17 December</h3>
-      <p>The summit ended just after midnight with no deal on the 2028 to 2034 budget, and day two was cancelled. Seven frugal states including Sweden want deeper cuts; Slovakia, Hungary and Czechia still oppose the 45 billion euro Ukraine loan.</p>
-      <p class="src">Euronews (center, T2); AP via The Washington Post (left, T2); Eunews (center, T2); bne IntelliNews (center, T2). Macron threatened to end negotiations after 31 December. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3><span class="region">Europe, Sweden</span> · Two failed votes, then a third try for Kristersson</h3>
+      <p>Two prime minister votes had failed by 16 November. Andersson gave up on 24 November after the Left Party refused her offer, and Speaker Norlén put Kristersson forward for a Moderate, Christian Democrat, Liberal and Centre government. Centre&#x27;s leadership backed a yes on 27 November, with at least a third voting no.</p>
+      <div class="src"><span class="status-open">Still open</span> · the vote was set for today at 13:00; he falls only if 175 MPs vote against him. A fourth failure would force an extra election.</div>
     </div>
     <div class="item">
-      <h3><span class="region">Asia and Pacific</span> Taiwan votes Saturday after Chinese air patrol</h3>
-      <p>Taiwan elects mayors and magistrates in all 22 cities and counties on 28 November. On the last campaign day 30 Chinese aircraft were detected around the island, 26 across the median line. Beijing has denounced Puma Shen, the ruling party's Taipei mayoral candidate, who is wanted by Chinese police for "separatism".</p>
-      <p class="src">Reuters (center, T2); Nikkei Asia (center, T2); Focus Taiwan (center, T2). Preview; results Saturday evening, analysis Monday. The vote is seen as a test before the 2028 presidential election. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
-    </div>
-    <div class="item">
-      <h3><span class="region">Africa</span> Generic HIV prevention jab reaches Africa at 40 dollars</h3>
-      <p>The first generic lenacapavir, made by Hetero, arrived in Zambia on Wednesday, with Uganda next and Zimbabwe later. It costs 40 dollars per person a year in 120 licensed countries, against about 28,000 for the brand in the US.</p>
-      <p class="src">Euronews (center, T2); Semafor (center, T2); Pharmaphorum (center, T2); Global Fund announcement, 25 November (T1, not read directly). Arrived just before the window, not covered before. A twice yearly jab at this price can bend the HIV curve; most people with HIV live in sub-Saharan Africa. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3><span class="region">Europe</span> · The EU budget and Ukraine&#x27;s 2027 loan stall together</h3>
+      <p>The Commission proposed a loan of up to €45bn for Ukraine&#x27;s 2027 on 18 November, whose EU guarantee needs unanimity; Hungary, Slovakia, Czechia and Bulgaria signalled opt-outs. Leaders then split over Costa&#x27;s €1,582bn 2028 to 2034 budget, Merz linked the two, and the summit collapsed after midnight on 27 November. Sweden sits with the frugal seven.</p>
+      <div class="src"><span class="status-open">Still open</span> · talks resume 17 to 18 December.</div>
     </div>
   </section>
   <section>
-    <div class="section-label">3 &middot; Energy</div>
+    <div class="section-label">Energy</div>
     <div class="item">
-      <h3>1 &middot; Saturday: Nordic prices fall by a third to a half</h3>
-      <p>Saturday's day-ahead averages: SE3 154.80 euros per MWh (Friday 276.60), SE4 186.64 (315.89), Germany 191.77 (301.82), NO1 187.10 (272.43), FI 99.50 (200.68), SE2 65.88 (134.63). SE4 is back below Germany.</p>
-      <p class="src">energy-charts.info day-ahead, daily average of all 96 quarter-hours for 28 November delivery, recomputed by the desk (T1; Finland on the central European delivery day). SE1 68.19. The cause, wind or weekend demand, is unverified. Verification: <span class="vlabel">verified, primary source</span>.</p>
+      <h3>SE3 hits its 2026 high as reactors return</h3>
+      <p>With four of Sweden&#x27;s six reactors offline on 17 November, SE3 day-ahead doubled from €95.57/MWh to €205.10. Forsmark 1, Forsmark 3 and Ringhals 4 returned, yet SE3 hit the year&#x27;s high of €282.72 for 26 November, and SE4 cleared above Germany on 25, 26 and 27 November. Southern Norway&#x27;s reservoirs sit at 50.8 percent, below their 20 year minimum.</p>
+      <div class="src"><span class="status-open">Still open</span> · Forsmark 2, shut since 27 November, back 2 December; Ringhals 3 on 20 December.</div>
     </div>
     <div class="item">
-      <h3>2 &middot; OPEC+ set to freeze quotas; January Brent near 96</h3>
-      <p>OPEC+ has agreed in principle to hold output targets unchanged in the first quarter of 2027 at Sunday's meeting, three sources told Reuters. January Brent settled at 96.57 dollars Thursday, up 1.96, and traded at 95.38 at 16:38 CET Friday, intraday.</p>
-      <p class="src">Reuters via Yahoo Finance and RTE (center, T2 carriers); CNBC quote service (center, T2, timed quotes). A freeze defers the Iraq and Kazakhstan capacity fight. Reuters also reports the US urged Venezuela and Iraq to consider leaving OPEC. January expires 30 November. Verification: <span class="vlabel">verified, reliable secondary (prices); single source, unconfirmed (the OPEC+ agreement in principle)</span>.</p>
-    </div>
-    <div class="item">
-      <h3>3 &middot; Olkiluoto 3 held at 440 MW until Monday</h3>
-      <p>Olkiluoto 3, 1,600 MW, has been limited to about 440 MW for a fault investigation since 15:00 CET Thursday. TVO has extended the limit twice, now to 01:00 Finnish time on 30 November, with a test near 100 MW on Saturday.</p>
-      <p class="src">Teollisuuden Voima market notices via the Nord Pool UMM API, versions 1 to 3, 26 November 14:58 to 27 November 16:40 CET (T1). Forsmark 2 stays out until 2 December. Verification: <span class="vlabel">verified, primary source</span>.</p>
+      <h3>Brent: a three month low, then the Gulf strikes</h3>
+      <p>Brent settled at $95.84 on 13 November; the IEA&#x27;s projected fourth quarter surplus weighed on it from 16 November, and Libya&#x27;s Sharara pipeline reopening pulled January Brent to a three month low of $89.37 on 23 November. Gulf attacks, including the claimed Ras Tanura strike, reversed that: the January contract settled at $96.57 on 26 November.</p>
+      <div class="src"><span class="status-open">Still open</span> · the 29 November OPEC+ outcome is not yet in the archive.</div>
     </div>
   </section>
   <section>
-    <div class="section-label">4 &middot; Economy</div>
+    <div class="section-label">Economy</div>
     <div class="item">
-      <h3>1 &middot; French and Spanish inflation fall as fuel eases</h3>
-      <p>France's harmonised inflation fell to 3.2 percent in November from 3.7, the national index to 2.9 from 3.4. Spain's fell to 4.1 from 4.9, core to 2.6 from 3.1. Both are the first large euro area readings before the ECB's 17 December decision.</p>
-      <p class="src">INE flash estimate, 27 November (T1); INSEE provisional estimate, 27 November (T1); Euronews (center, T2); Reuters (center, T2). They weaken the case for the rise the ECB's October account set out. Verification: <span class="vlabel">verified, primary source</span>.</p>
+      <h3>The AI sell-off all but erases Wall Street&#x27;s year</h3>
+      <p>After seven straight losses the S&amp;P 500 closed at 6,910.39 on 20 November, up 0.9 percent for 2026. Nvidia&#x27;s reinstatement of Jensen Huang lifted it 4.7 percent on 23 November, then selling returned: the Kospi fell 6.2 percent on 25 November and Beijing called in its state-backed funds on 27 November.</p>
+      <div class="src"><span class="status-resolved">Arc closed for the month</span></div>
     </div>
     <div class="item">
-      <h3>2 &middot; Sweden grows 0.5 percent but households turn gloomy</h3>
-      <p>Statistics Sweden's full release put third quarter growth at 0.5 percent on the quarter, 2.8 on the year, led by household consumption. The same day, Konjunkturinstitutet's household confidence fell to 90.3 from 94.2, the overall indicator to 104.7 from 107.4.</p>
-      <p class="src">Statistics Sweden, 27 November (T1); Konjunkturinstitutet, 27 November (T1, headline); Göteborgs-Posten (right, T2); Börsvärlden (center, T3). Net exports were a drag. Verification: <span class="vlabel">verified, primary source</span>.</p>
+      <h3>Central banks line up December rate rises</h3>
+      <p>The Fed&#x27;s rate stayed at 3.75 to 4.00 percent, but core PCE inflation of 3.3 percent (25 November) left a 9 December rise fully priced. Euro area October inflation was confirmed at 4.0 percent and the ECB&#x27;s account pointed to a December rise. The Riksbank, at 2.00 percent after its 4 November hike, signals only gradual normalisation.</p>
+      <div class="src"><span class="status-open">Still open</span> · Fed 9 December, ECB 17 December.</div>
     </div>
     <div class="item">
-      <h3>3 &middot; Euro area sentiment falls again</h3>
-      <p>The European Commission's economic sentiment indicator fell further to 95.8 in November from 96.5, below the 97.2 expected and the lowest since June. Industry fell to minus 5.1; selling price expectations reached a six month high.</p>
-      <p class="src">European Commission business and consumer survey (T1, headline); Anadolu Agency (center, T2); Il Sole 24 Ore (right, T2); Brussels Signal citing a Reuters poll (right, T3); Trading Economics (T3). Weaker activity with higher price plans is the mix the ECB faces in December. Verification: <span class="vlabel">verified, reliable secondary (95.8 from 96.5); single source, unconfirmed (consensus, industry and price detail)</span>.</p>
+      <h3>Washington opens a tariff front on the EU and China</h3>
+      <p>On 25 November the US proposed Section 301 tariffs, a trade law for retaliating against practices it deems unfair, on 14 economies: 15 percent on the EU, including existing duties and matching its deal cap, and up to 20 percent extra on China.</p>
+      <div class="src"><span class="status-open">Still open</span> · the US-China truce expires 10 January.</div>
     </div>
   </section>
   <section>
-    <div class="section-label">5 &middot; Politics</div>
+    <div class="section-label">Politics</div>
     <div class="item">
-      <h3>1 &middot; Sweden: Centre leaders back Kristersson; council decides Sunday</h3>
-      <p>Centre leader Thand Ringqvist said her board and MPs back a yes on Monday and joining a four party minority government; at least a third voted no, SVT reports. The party's trust council decides Sunday. Kristersson falls only if 175 MPs vote against him.</p>
-      <p class="src">SVT Nyheter (center, T2); TV4 (center, T2); Fokus (right, T2); Riksdagen (T1, seats); Brussels Signal (right, T3, the Sweden Democrats' stance). The left bloc holds 151 seats; with the Sweden Democrats reportedly abstaining, only an active no from at least 24 of Centre's 25 MPs blocks him. Their abstention is not yet formally decided. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3>COP31 collapses without fossil fuel language</h3>
+      <p>A revised Antalya draft on 19 November deleted both references to limiting fossil fuels and the $120bn adaptation target, stepping back from the Dubai pledge. On 22 November the summit president declared no agreement after the EU, Panama and the Marshall Islands objected. COP32 goes to Addis Ababa.</p>
+      <div class="src"><span class="status-resolved">Arc closed for the month</span></div>
     </div>
     <div class="item">
-      <h3>2 &middot; Israel: Eisenkot skips extension; Bennett prefers unity with Likud</h3>
-      <p>Gadi Eisenkot said he aims to form a government within the eight days left on his mandate and will not seek an extension. Naftali Bennett said he prefers a unity government with Likud under Eisenkot as prime minister.</p>
-      <p class="src">Times of Israel (center, T2); Jerusalem Post via Yahoo (right, T2). Bennett has hedged before; the bloc targets signed deals by 1 to 2 December. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
-    </div>
-    <div class="item">
-      <h3>3 &middot; Zelensky likens Trump's Putin friendship to befriending Hitler</h3>
-      <p>Zelensky told the BBC on Thursday that Trump calling Putin his friend is like calling Hitler a friend. Overnight Russia launched 155 drones at Ukraine, 110 shot down, causing power outages in six regions.</p>
-      <p class="src">BBC via ABC Australia (center, T2); Reuters (center, T2); Ukrinform (center, T2); Kyiv Independent (center, T2); The Daily Beast (left, T3). Earlier this week Kushner said Putin "has agreed not to use nuclear weapons" (Meduza). No White House response by the cutoff. Verification: <span class="vlabel">verified, reliable secondary</span>.</p>
+      <h3>Hernández de Cos emerges to succeed Lagarde</h3>
+      <p>Lagarde leaves on 7 February 2027. On 26 November a majority of euro area leaders backed Spain&#x27;s Pablo Hernández de Cos after the Netherlands dropped Klaas Knot. He will inherit an ECB already talking of hikes.</p>
+      <div class="src"><span class="status-open">Still open</span> · European Parliament hearing reportedly 7 December.</div>
     </div>
   </section>
-  <section class="longview">
-    <div class="section-label">6 &middot; The long view</div>
-    <p class="longview-intro">How different countries' economies are doing, as a counterbalance to the daily news. 35 economies ranked by the average of each economy's rank on GDP growth, inflation (lower is better) and equities year to date, plus the Eurozone aggregate (unranked). Click any column header to sort; click again to flip; the # column restores the composite order. Last full verification: 23 November 2026.</p>
+  <div class="part-label">Part two · What moved</div>
+  <section class="movers">
+    <p class="moved-intro">The month&#x27;s mover was equities: 27 of 35 national markets lost at least three points of year to date gain in eleven days, led by South Korea (+25.5 to +15.6), the United States (+10.5 to +0.9) and Japan (+21.5 to +12.1). Most bonds rallied, the US 10 year falling from 5.15 to 4.92 percent even as a Fed hike became fully priced. South Korea was the only central bank to move, hiking to 3.25. Sweden&#x27;s OMXS30 gave back six points to +10.1 while the 10 year eased to 3.00 and inflation held at 0.9 percent. Spain&#x27;s November flash cooled most, 4.9 to 4.1.</p>
     <div class="table-wrap">
       <table>
-        <thead>
-          <tr>
-            <th>#</th>
-            <th>Economy</th>
-            <th>GDP<br><span class="per">% yoy</span></th>
-            <th>Inflation<br><span class="per">% yoy</span></th>
-            <th>Policy<br><span class="per">%</span></th>
-            <th>10y<br><span class="per">%</span></th>
-            <th>Stocks<br><span class="per">YTD %</span></th>
-            <th>Debt<br><span class="per">% of GDP</span></th>
-          </tr>
-        </thead>
+        <thead><tr><th>Metric</th><th>16 Nov to 27 Nov</th></tr></thead>
         <tbody>
-          <tr>
-            <td>1</td>
-            <td>Slovenia</td>
-            <td>+3.7 <span class="per">Q3</span></td>
-            <td>+3.3 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.91</td>
-            <td>+27.4 <span class="per">SBITOP (Sep, stale)</span></td>
-            <td>64.7 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>2</td>
-            <td>South Korea</td>
-            <td>+3.4 <span class="per">Q3</span></td>
-            <td>+2.8 <span class="per">Oct</span></td>
-            <td>3.25</td>
-            <td>3.84</td>
-            <td>+15.6 <span class="per">KOSPI</span></td>
-            <td>52.3 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>3</td>
-            <td>Poland</td>
-            <td>+3.6 <span class="per">Q3</span></td>
-            <td>+3.5 <span class="per">Oct</span></td>
-            <td>3.75</td>
-            <td>6.29</td>
-            <td>+26.1 <span class="per">WIG20</span></td>
-            <td>64.5 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr class="sweden">
-            <td>4</td>
-            <td>Sweden</td>
-            <td>+2.8 <span class="per">Q3</span></td>
-            <td>+0.9 <span class="per">CPI, Oct; CPIF +1.1 Oct</span></td>
-            <td>2.00</td>
-            <td>3.00</td>
-            <td>+10.1 <span class="per">OMXS30</span></td>
-            <td>35.3 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>5</td>
-            <td>Switzerland</td>
-            <td>+3.0 <span class="per">Q3</span></td>
-            <td>+1.5 <span class="per">Oct</span></td>
-            <td>0.00</td>
-            <td>0.54</td>
-            <td>+9.8 <span class="per">SMI</span></td>
-            <td>39.4 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>6</td>
-            <td>Hungary</td>
-            <td>+1.5 <span class="per">Q3</span></td>
-            <td>+2.0 <span class="per">Oct</span></td>
-            <td>5.50</td>
-            <td>5.57</td>
-            <td>+24.0 <span class="per">BUX</span></td>
-            <td>75.6 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>7</td>
-            <td>Israel</td>
-            <td>+6.7 <span class="per">Q3</span></td>
-            <td>+1.1 <span class="per">Oct</span></td>
-            <td>3.25</td>
-            <td>4.22</td>
-            <td>+2.7 <span class="per">TA-125</span></td>
-            <td>68.5 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>8</td>
-            <td>China</td>
-            <td>+4.5 <span class="per">Q3</span></td>
-            <td>+0.7 <span class="per">Oct</span></td>
-            <td>3.00 LPR</td>
-            <td>1.59</td>
-            <td>-14.6 <span class="per">CSI 300</span></td>
-            <td>99.2 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>9</td>
-            <td>Denmark</td>
-            <td>+3.2 <span class="per">Q3</span></td>
-            <td>+2.2 <span class="per">Oct</span></td>
-            <td>1.85</td>
-            <td>3.12</td>
-            <td>+5.3 <span class="per">OMXC25</span></td>
-            <td>27.1 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>10</td>
-            <td>Japan</td>
-            <td>+1.1 <span class="per">Q3</span></td>
-            <td>+2.3 <span class="per">Oct</span></td>
-            <td>1.25</td>
-            <td>2.79</td>
-            <td>+12.1 <span class="per">Nikkei 225</span></td>
-            <td>229.6 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>11</td>
-            <td>Latvia</td>
-            <td>+3.0 <span class="per">Q2</span></td>
-            <td>+3.1 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.73*</td>
-            <td>+9.0 <span class="per">OMX Riga</span></td>
-            <td>48.0 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>12</td>
-            <td>Luxembourg</td>
-            <td>+1.3 <span class="per">Q2</span></td>
-            <td>+2.7 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.30*</td>
-            <td>+10.2 <span class="per">LuxX (Sep, stale)</span></td>
-            <td>28.2 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>13</td>
-            <td>Portugal</td>
-            <td>+2.4 <span class="per">Q3</span></td>
-            <td>+3.8 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.78</td>
-            <td>+12.3 <span class="per">PSI</span></td>
-            <td>92.5 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>14</td>
-            <td>Ireland</td>
-            <td>+3.6 <span class="per">Q3</span></td>
-            <td>+4.3 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.44</td>
-            <td>+9.8 <span class="per">ISEQ</span></td>
-            <td>35.3 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>15</td>
-            <td>Netherlands</td>
-            <td>+2.1 <span class="per">Q3</span></td>
-            <td>+3.7 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.43</td>
-            <td>+12.1 <span class="per">AEX</span></td>
-            <td>43.7 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>16</td>
-            <td>Norway</td>
-            <td>+0.9 <span class="per">Q3</span></td>
-            <td>+3.6 <span class="per">Oct</span></td>
-            <td>4.50</td>
-            <td>4.25</td>
-            <td>+20.7 <span class="per">OSEBX</span></td>
-            <td>45.0 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>17</td>
-            <td>Mexico</td>
-            <td>+3.3 <span class="per">Q3</span></td>
-            <td>+3.8 <span class="per">Oct</span></td>
-            <td>6.25</td>
-            <td>9.34</td>
-            <td>+6.7 <span class="per">IPC</span></td>
-            <td>61.8 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>18</td>
-            <td>Austria</td>
-            <td>+0.6 <span class="per">Q3</span></td>
-            <td>+3.6 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.55</td>
-            <td>+16.5 <span class="per">ATX</span></td>
-            <td>83.6 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>19</td>
-            <td>Greece</td>
-            <td>+1.9 <span class="per">Q2</span></td>
-            <td>+5.7 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>4.26</td>
-            <td>+20.4 <span class="per">Athens Gen.</span></td>
-            <td>140.8 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>20</td>
-            <td>Slovakia</td>
-            <td>+0.5 <span class="per">Q3</span></td>
-            <td>+3.0 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>4.25</td>
-            <td>+10.9 <span class="per">SAX (Sep, stale)</span></td>
-            <td>60.6 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>21</td>
-            <td>Finland</td>
-            <td>+2.1 <span class="per">Q3</span></td>
-            <td>+3.1 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.70</td>
-            <td>+3.5 <span class="per">OMXH25</span></td>
-            <td>90.2 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>22</td>
-            <td>Spain</td>
-            <td>+2.7 <span class="per">Q3</span></td>
-            <td>+4.1 <span class="per">Nov flash</span></td>
-            <td>2.50 ECB</td>
-            <td>3.91</td>
-            <td>+9.0 <span class="per">IBEX 35</span></td>
-            <td>101.4 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>23</td>
-            <td>Estonia</td>
-            <td>+2.2 <span class="per">Q3</span></td>
-            <td>+4.2 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.28*</td>
-            <td>+9.2 <span class="per">OMX Tallinn</span></td>
-            <td>26.1 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>24</td>
-            <td>Czech Republic</td>
-            <td>+1.6 <span class="per">Q3</span></td>
-            <td>+2.4 <span class="per">Oct</span></td>
-            <td>4.00</td>
-            <td>5.26</td>
-            <td>-4.4 <span class="per">PX</span></td>
-            <td>43.8 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>25</td>
-            <td>Canada</td>
-            <td>+1.1 <span class="per">Q2</span></td>
-            <td>+3.1 <span class="per">Oct</span></td>
-            <td>2.50</td>
-            <td>3.69</td>
-            <td>+4.7 <span class="per">TSX</span></td>
-            <td>113.5 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>26</td>
-            <td>Germany</td>
-            <td>+1.1 <span class="per">Q3</span></td>
-            <td>+2.8 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>3.30</td>
-            <td>+1.3 <span class="per">DAX</span></td>
-            <td>63.4 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>27</td>
-            <td>United Kingdom</td>
-            <td>+1.9 <span class="per">Q3</span></td>
-            <td>+3.6 <span class="per">Oct</span></td>
-            <td>4.00</td>
-            <td>5.25</td>
-            <td>+4.2 <span class="per">FTSE 100</span></td>
-            <td>102.8 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>28</td>
-            <td>United States</td>
-            <td>+2.3 <span class="per">Q3</span></td>
-            <td>+3.7 <span class="per">Sep</span></td>
-            <td>3.75 to 4.00</td>
-            <td>4.92</td>
-            <td>+0.9 <span class="per">S&amp;P 500</span></td>
-            <td>123.9 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>29</td>
-            <td>Belgium</td>
-            <td>+0.7 <span class="per">Q3</span></td>
-            <td>+5.3 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>4.30</td>
-            <td>+14.2 <span class="per">BEL 20</span></td>
-            <td>110.2 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>30</td>
-            <td>Colombia</td>
-            <td>+0.5 <span class="per">Q3</span></td>
-            <td>+6.3 <span class="per">Oct</span></td>
-            <td>12.25</td>
-            <td>12.85</td>
-            <td>+11.2 <span class="per">COLCAP</span></td>
-            <td>59.9 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>31</td>
-            <td>France</td>
-            <td>-0.1 <span class="per">Q3</span></td>
-            <td>+2.9 <span class="per">Nov prov.</span></td>
-            <td>2.50 ECB</td>
-            <td>4.88</td>
-            <td>-2.7 <span class="per">CAC 40</span></td>
-            <td>119.1 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>32</td>
-            <td>Turkey</td>
-            <td>+2.3 <span class="per">Q2</span></td>
-            <td>+29.8 <span class="per">Oct</span></td>
-            <td>36.00</td>
-            <td>33.55†</td>
-            <td>-1.2 <span class="per">BIST 100</span></td>
-            <td>23.5 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>33</td>
-            <td>Italy</td>
-            <td>+0.8 <span class="per">Q3</span></td>
-            <td>+5.5 <span class="per">Oct</span></td>
-            <td>2.50 ECB</td>
-            <td>4.41</td>
-            <td>+8.4 <span class="per">FTSE MIB</span></td>
-            <td>139.9 <span class="per">Q2 26</span></td>
-          </tr>
-          <tr>
-            <td>34</td>
-            <td>Chile</td>
-            <td>-1.1 <span class="per">Q3</span></td>
-            <td>+4.5 <span class="per">Oct</span></td>
-            <td>4.50</td>
-            <td>6.10</td>
-            <td>+9.1 <span class="per">IPSA (Sep, stale)</span></td>
-            <td>41.8 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>35</td>
-            <td>Iceland</td>
-            <td>-1.1 <span class="per">Q2</span></td>
-            <td>+5.8 <span class="per">Nov</span></td>
-            <td>8.00</td>
-            <td>6.81</td>
-            <td>-6.8 <span class="per">OMXI15 (Sep, stale)</span></td>
-            <td>56.1 <span class="per">2025</span></td>
-          </tr>
-          <tr>
-            <td>&middot;</td>
-            <td>Eurozone (aggregate, unranked)</td>
-            <td>+1.3 <span class="per">Q3 flash</span></td>
-            <td>+4.0 <span class="per">Oct</span></td>
-            <td>2.50 deposit</td>
-            <td>3.30 Bund</td>
-            <td>+2.5 <span class="per">Stoxx 50</span></td>
-            <td>88.8 <span class="per">Q2 26</span></td>
-          </tr>
+          <tr class="sweden"><td>Sweden policy rate</td><td>2.00 (unchanged)</td></tr>
+          <tr class="sweden"><td>Sweden 10y yield</td><td>3.08 → 3.00</td></tr>
+          <tr class="sweden"><td>Sweden equities YTD</td><td>+16.4 → +10.1</td></tr>
+          <tr><td>United States equities YTD</td><td>+10.5 → +0.9</td></tr>
+          <tr><td>United States 10y yield</td><td>5.15 → 4.92</td></tr>
+          <tr><td>South Korea policy</td><td>3.00 → 3.25 (hike)</td></tr>
+          <tr><td>South Korea equities YTD</td><td>+25.5 → +15.6</td></tr>
+          <tr><td>Japan equities YTD</td><td>+21.5 → +12.1</td></tr>
+          <tr><td>Spain inflation</td><td>4.9 → 4.1</td></tr>
+          <tr><td>Eurozone equities YTD</td><td>+10.2 → +2.5</td></tr>
         </tbody>
       </table>
     </div>
-
-    <div class="item desknote">
-      <h3>Data desk, this pass</h3>
-      <p>Daily refresh, not a full re-verification; the next weekly pass is due 30 November. Three inflation cells changed. Spain +4.1 (November flash) from +4.9, INE 27 November. France +2.9 (November provisional) from +3.4, INSEE 27 November. Iceland +5.8 (November) from +5.9, Statistics Iceland 26 November, missed by yesterday's pass. Sweden's third quarter GDP holds at +2.8 year on year after Statistics Sweden's full release. France rises from 34th to 31st; Spain passes Estonia; the Czech Republic and Canada swap 24th and 25th. Equities and ten year yields still show the 20 November close.</p>
-      <p>* No liquid daily ten year quote; indicative only, for Estonia, Latvia and Luxembourg. † Turkey's ten year rests on one thin quote. Ten year yields for the United States, Sweden, Norway and Canada come from the treasury or central bank; the rest come from one market data feed.</p>
-    </div>
+    <p class="src" style="margin-top: 0.6rem;">Trends computed by newsroom/tools/monthly-trends.py over the 16 and 27 November issues; the 12 and 13 November issues carried no long view table. Values inherit the fact-checking of their source issues.</p>
   </section>
-  <script>
-    (function () {
-      var table = document.querySelector('.longview table');
-      if (!table) return;
-      var tbody = table.tBodies[0];
-      var ths = Array.prototype.slice.call(table.tHead.rows[0].cells);
-      var state = { col: 0, dir: 1 };
-
-      ths.forEach(function (th, i) {
-        var ind = document.createElement('span');
-        ind.className = 'sort-ind';
-        th.appendChild(ind);
-        th.setAttribute('tabindex', '0');
-        th.setAttribute('role', 'button');
-        th.addEventListener('click', function () { sortBy(i); });
-        th.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sortBy(i); }
-        });
-      });
-
-      function cellNum(row, i) {
-        var t = row.cells[i].textContent;
-        var m = t.match(/[+-]?\d+(\.\d+)?/);
-        return m ? parseFloat(m[0]) : NaN;
-      }
-      function cellText(row, i) {
-        return row.cells[i].textContent.trim().toLowerCase();
-      }
-
-      function sortBy(i) {
-        var textCol = (i === 1);
-        if (state.col === i) {
-          state.dir = -state.dir;
-        } else {
-          state.col = i;
-          state.dir = textCol ? 1 : -1;
-        }
-        var rows = Array.prototype.slice.call(tbody.rows);
-        rows.sort(function (a, b) {
-          if (textCol) {
-            return state.dir * cellText(a, i).localeCompare(cellText(b, i));
-          }
-          var va = cellNum(a, i), vb = cellNum(b, i);
-          if (isNaN(va) && isNaN(vb)) return 0;
-          if (isNaN(va)) return 1;
-          if (isNaN(vb)) return -1;
-          return state.dir === -1 ? (vb - va) : (va - vb);
-        });
-        rows.forEach(function (r) { tbody.appendChild(r); });
-        ths.forEach(function (th, j) {
-          th.querySelector('.sort-ind').textContent = (j === state.col) ? (state.dir === -1 ? '▾' : '▴') : '';
-          th.setAttribute('aria-sort', j === state.col ? (state.dir === -1 ? 'descending' : 'ascending') : 'none');
-        });
-      }
-    })();
-  </script>
   <div class="footer">
-    <p>Issue No. 32, Friday 27 November 2026. Coverage window Thursday 26 November 16:30 to Friday 27 November 16:30 CET. About 760 words of item text including headlines and the top line, about 4 minutes at 200 words a minute, plus the table.</p>
-    <p><strong>Dated triggers ahead:</strong> Taiwan local elections 28 November; OPEC+ meets, Centre Party council decides and Spain votes 29 November; Riksdag vote on Kristersson as prime minister 30 November at 13:00; January Brent expires and Olkiluoto 3's limit ends 30 November; Canada, Latvia and Turkey third quarter GDP and the German and Italian November flash inflation 30 November; Eurostat November flash inflation and Estonia's border closure 1 December; NVE week 48 reservoirs and Forsmark 2 back 2 December; Eisenkot's mandate ends 6 December; European Parliament hearing for Hernández de Cos reportedly 7 December; Norway budget vote 7 December; Fed decision 9 December; US government funding deadline 11 December; ECB decision 17 December; EU budget and Ukraine loan summit 17 to 18 December; Bank of Japan 17 to 18 December; Ringhals 3 due back 20 December; US third quarter GDP third estimate 23 December; De Wever's Belgian budget deadline 31 December; US tariff comments due 5 January; the US-China trade truce expires 10 January; US tariff hearings start 25 January; China's mineral export pause ends 27 January; Lagarde leaves the ECB 7 February.</p>
-    <p>Source mix: all three lean groups are represented, the left and right thinly; the desks could not fetch The Guardian, The New York Times, The Wall Street Journal, The Times or The Telegraph this pass. Left: The Washington Post (AP copy), NBC News, The Daily Beast. Centre and wire: Reuters, AP, Bloomberg, CNBC, CBS News, BBC, Al Jazeera, Euronews, Pharmaphorum, Ukrinform, Kyiv Independent, Eunews, bne IntelliNews, The National, Khaleej Times, Arab News, Xinhua, Nikkei Asia, Focus Taiwan, Semafor, Anadolu, RTE, SVT, TV4, Times of Israel, ABC Australia, plus primary sources (European Commission, INE, INSEE, Statistics Sweden, Statistics Iceland, Konjunkturinstitutet, Riksdagen, Nord Pool market notices, energy-charts). Right: Jerusalem Post, Il Sole 24 Ore, Iran International, Fokus, Göteborgs-Posten, Brussels Signal.</p>
+    <p>Dropped for the 5-minute budget: Congo&#x27;s Ebola outbreak (rose steadily to 12,021 cases by 24 November with no turning point), the US midterms (a one week story), Israel&#x27;s coalition talks, the Dutch wealth tax crisis, Anthropic&#x27;s listing, Swedish producer prices, the Shenzhen summit, and European gas, where TTF held roughly between €85 and €96/MWh through 23 November and the feared winter spike never came.</p>
+    <p>Synthesized from the twelve archived daily issues of November 2026 (12, 13, 16 to 20, 23 to 27 November) and the kill log; each underlying item was fact-checked at original publication, except the 12 and 13 November catch-up issues, which were preliminary and from which no unconfirmed figure is carried here. This edition passed the Fact-checker desk&#x27;s synthesis-integrity pass before publishing; twelve fixes were applied, mostly misattributed causes and one weekday-to-date slip. Item text about 888 words plus the movers table; estimated read about 5 minutes.</p>
   </div>
 </div>
